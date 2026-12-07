@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tarun Kumar – Data Analyst & AI Evaluation Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120b1e;--s:#1c1230;--ink:#fff4e8;--mut:#b6a6cc;--line:#32244d;--a:#ff7a45;--b:#ff3d8b;--c:#ffd166;--d:#5eead4;--h:"Space Grotesk","Segoe UI",sans-serif;--m:"JetBrains Mono",Consolas,monospace;--t:"Inter","Segoe UI",sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fff7f0;--s:#fff;--ink:#2a1633;--mut:#6e5a7c;--line:#f0dccb;--a:#e8590c;--b:#d6246e;--c:#c98a00;--d:#0d9488}}
+:root[data-theme="light"]{--bg:#fff7f0;--s:#fff;--ink:#2a1633;--mut:#6e5a7c;--line:#f0dccb;--a:#e8590c;--b:#d6246e;--c:#c98a00;--d:#0d9488}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--t)}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font:700 18px var(--h)}nav div{display:flex;gap:18px;font-size:14px}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--a)}
+.hero{position:relative;overflow:hidden;padding:70px 0 50px}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .w{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+h1{font:700 clamp(44px,8vw,84px)/1 var(--h);letter-spacing:-.03em;margin:0 0 14px;background:linear-gradient(90deg,var(--ink),var(--a) 60%,var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font:500 clamp(18px,2.6vw,26px) var(--m);color:var(--a);min-height:1.6em;margin:0 0 16px}
+.role i{display:inline-block;width:10px;height:1.1em;background:var(--a);vertical-align:-3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mut);max-width:52ch;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 20px;border-radius:10px;font-weight:500;text-decoration:none;border:1.5px solid var(--line);background:var(--s);transition:.2s}
+.btn:hover{border-color:var(--a);transform:translateY(-2px)}
+.btn.p{background:linear-gradient(90deg,var(--a),var(--b));border:0;color:#fff}
+.term{background:var(--s);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.term .bar{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);font:12px var(--m);color:var(--mut);align-items:center}
+.term .bar s{width:10px;height:10px;border-radius:50%;background:var(--line);text-decoration:none}
+.term pre{margin:0;padding:16px;font:13px/1.7 var(--m);min-height:190px;white-space:pre-wrap;color:var(--ink)}
+.k{color:var(--b)}.n{color:var(--d)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:-10px;padding-bottom:20px}
+.stat{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stat strong{display:block;font:700 40px/1.1 var(--h);color:var(--a)}.stat span{color:var(--mut);font-size:14px}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(28px,4vw,40px)/1.1 var(--h);letter-spacing:-.02em;margin:0 0 8px}
+.sub{color:var(--mut);margin:0 0 30px;max-width:62ch}
+h3{font:700 19px/1.3 var(--h);margin:0 0 6px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.step{position:relative;background:var(--s);border:1px solid var(--line);border-radius:12px;padding:16px;font:500 15px var(--h);animation:glow 9s infinite}
+.step small{display:block;font:400 13px var(--t);color:var(--mut);margin-top:4px}
+@keyframes glow{0%,14%,100%{border-color:var(--line);box-shadow:none}5%,10%{border-color:var(--a);box-shadow:0 0 22px color-mix(in srgb,var(--a) 45%,transparent)}}
+.job{padding:0 0 26px 24px;border-left:2px solid var(--line);position:relative}
+.job:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px color-mix(in srgb,var(--a) 25%,transparent)}
+.when{font:13px var(--m);color:var(--mut);margin-bottom:8px}
+ul{margin:8px 0 0;padding-left:20px}li{margin-bottom:6px;max-width:76ch}
+.viz{display:grid;grid-template-columns:260px 1fr;gap:30px;align-items:center;background:var(--s);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:26px}
+.donut{width:220px;height:220px;border-radius:50%;margin:auto;position:relative;transition:.9s}
+.donut:after{content:attr(data-n);position:absolute;inset:34px;border-radius:50%;background:var(--s);display:grid;place-items:center;font:700 34px var(--h)}
+.bars{display:grid;gap:12px}.row{display:grid;grid-template-columns:150px 1fr 24px;gap:12px;align-items:center;font-size:14px}
+.track{height:12px;background:var(--line);border-radius:99px;overflow:hidden}.fill{height:100%;width:0;border-radius:99px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filters button{font:500 14px var(--t);padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--s);color:var(--mut);cursor:pointer}
+.filters button.on{background:linear-gradient(90deg,var(--a),var(--b));color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--a)}
+.card .tag{font:12px var(--m);color:var(--a);margin-bottom:8px}.card p{color:var(--mut);font-size:15px;margin:0 0 14px;flex:1}
+.card a{font-weight:500;color:var(--a);text-decoration:none}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.sk{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chips span{border:1px solid var(--line);padding:4px 12px;border-radius:99px;font-size:14px;transition:.2s}.chips span:hover{border-color:var(--a);color:var(--a)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px}
+.big{font:700 clamp(22px,5vw,42px)/1.2 var(--h);color:var(--a);word-break:break-word;text-decoration:none}
+footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cc{background:var(--s);border:1px solid var(--line);border-radius:16px;padding:22px}.cc.full{grid-column:1/-1}
+.cc h3{margin-bottom:2px}.cc .cap{color:var(--mut);font-size:14px;margin:0 0 18px}
+.dn{display:flex;align-items:center;gap:22px;flex-wrap:wrap;justify-content:center}
+.donut{width:190px;height:190px;border-radius:50%;position:relative;opacity:0;transform:scale(.5) rotate(-120deg);transition:1.1s cubic-bezier(.2,.8,.2,1)}
+.in .donut{opacity:1;transform:none}
+.donut:after{content:attr(data-n);position:absolute;inset:32px;border-radius:50%;background:var(--s);display:grid;place-items:center;font:700 32px var(--h)}
+.lg{display:grid;gap:8px;font-size:14px}.lg span{display:flex;align-items:center;gap:8px}.lg i{width:12px;height:12px;border-radius:4px}
+.cols{display:flex;align-items:flex-end;justify-content:space-around;gap:14px;height:210px;border-bottom:1px solid var(--line)}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;text-align:center}
+.col b{font:700 20px var(--h)}.col div{width:100%;max-width:70px;border-radius:10px 10px 0 0;height:0;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.in .col div{height:var(--h)}
+.labs{display:flex;justify-content:space-around;gap:14px;font-size:13px;color:var(--mut);text-align:center;margin-top:8px}.labs span{flex:1}
+.tl{position:relative;padding-top:26px}
+.tl .ax{position:absolute;top:0;bottom:0;border-left:1px dashed var(--line);font:12px var(--m);color:var(--mut);padding-left:5px}
+.tr{position:relative;height:40px;margin-bottom:10px}
+.tr em{position:absolute;left:0;top:-1px;font:normal 12px var(--m);color:var(--mut);display:none}
+.tb{position:absolute;top:4px;height:32px;border-radius:8px;display:flex;align-items:center;padding:0 10px;font:500 13px var(--t);color:#1a0f2a;white-space:nowrap;overflow:hidden;transform:scaleX(0);transform-origin:left;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.in .tb{transform:none}
+.dot{position:absolute;top:10px;width:20px;height:20px;border-radius:50%;background:var(--d);box-shadow:0 0 0 5px color-mix(in srgb,var(--d) 25%,transparent);transform:scale(0);transition:transform .6s 1.1s}.in .dot{transform:none}
+.rd{display:block;margin:auto;max-width:330px;width:100%}
+.rp{transform-origin:150px 150px;transform:scale(0);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.in .rp{transform:none}
+@media(max-width:760px){.charts{grid-template-columns:1fr}.tb{font-size:11px;padding:0 6px}}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.hero .w,.viz{grid-template-columns:1fr}.row{grid-template-columns:110px 1fr 20px}nav div{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Tarun Kumar</b><div><a href="#experience">Experience</a><a href="#charts">Charts</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero"><canvas id="net" aria-hidden="true"></canvas>
+<div class="w"><div>
+<h1>Tarun Kumar</h1>
+<p class="role"><span id="typed"></span><i></i></p>
+<p class="lead">I turn messy data and model outputs into clear reports and dashboards. I work with SQL, Python and Power BI, and I evaluate LLM quality at Ethara AI in Gurugram.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="https://github.com/Tarun0030" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://linkedin.com/in/tarunkumar0030" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<div class="term"><div class="bar"><s></s><s></s><s></s>&nbsp;sample_query.sql</div><pre id="code" aria-label="Sample SQL query"></pre></div>
+</div></header>
+
+<div class="w stats">
+<div class="stat rv"><strong data-to="9994">0</strong><span>transactions cleaned and analysed in one project</span></div>
+<div class="stat rv"><strong data-to="14">0</strong><span>projects in analytics, automation and web</span></div>
+<div class="stat rv"><strong data-to="6">0</strong><span>quality dimensions used to evaluate LLM outputs</span></div>
+</div>
+
+<section><div class="w rv"><h2>How I work with data</h2><p class="sub">The same loop I follow in analytics projects and in LLM quality checks.</p>
+<div class="flow">
+<div class="step" style="animation-delay:0s">Collect<small>Gather raw data</small></div>
+<div class="step" style="animation-delay:1.5s">Clean<small>Fix gaps and errors</small></div>
+<div class="step" style="animation-delay:3s">Validate<small>Rubrics and checks</small></div>
+<div class="step" style="animation-delay:4.5s">Analyse<small>SQL and Python</small></div>
+<div class="step" style="animation-delay:6s">Visualise<small>Charts and dashboards</small></div>
+<div class="step" style="animation-delay:7.5s">Report<small>Clear insights</small></div>
+</div></div></section>
+
+<section id="experience"><div class="w rv"><h2>Experience</h2><p class="sub">Ethara AI, Gurugram</p>
+<div class="job"><h3>LLM Post-Training Expert L1 (Data Quality and Evaluation)</h3><div class="when">Full-time (PPO from internship) | October 2026 to present</div>
+<ul><li>Evaluated model outputs on six quality dimensions, including truthfulness, reasoning and instruction following, and benchmarked them against GPT and Gemini baselines.</li>
+<li>Audited task execution and persona configurations with structured PASS/FAIL checks to find process gaps and repeated failure patterns.</li>
+<li>Analysed defects and edge cases in AI image and text outputs and documented them for project leads.</li>
+<li>Reviewed presentations, websites and video outputs using rubrics, frame-accurate timestamps and SOP-based QC.</li></ul></div>
+<div class="job"><h3>LLM Post-Training Intern (Data Operations)</h3><div class="when">January 2026 to October 2026</div>
+<ul><li>Cleaned, structured and validated datasets to improve data quality and annotation consistency.</li><li>Used Odoo and Git to manage workflows and dataset versions.</li><li>Tracked task status across multiple projects by following structured processes.</li></ul></div>
+</div></section>
+
+<section id="charts"><div class="w"><h2 class="rv">Portfolio in charts</h2><p class="sub rv">Every number here comes from my resume and my GitHub projects.</p>
+<div class="charts">
+<div class="cc rv"><h3>Projects by domain</h3><p class="cap">14 GitHub projects grouped by what they analyse or build</p><div class="dn"><div class="donut" id="donut" data-n="14" role="img" aria-label="Projects by domain"></div><div class="lg" id="lg"></div></div></div>
+<div class="cc rv"><h3>Projects by type</h3><p class="cap">Analysis, dashboards, automation and apps</p><div class="cols" id="cols"></div><div class="labs" id="labs"></div></div>
+<div class="cc full rv"><h3>My journey in data</h3><p class="cap">Education, work and certifications, October 2022 to December 2026</p><div class="tl" id="tl"></div></div>
+<div class="cc full rv"><h3>Skill areas</h3><p class="cap">Number of tools and skills I list in each area. This shows breadth, not a rating.</p><svg class="rd" id="radar" viewBox="-40 -10 380 330" role="img" aria-label="Radar chart of skill areas"></svg></div>
+</div></div></section>
+
+<section id="projects"><div class="w"><h2 class="rv">Projects</h2><p class="sub rv">All my GitHub projects. Tap a filter to explore.</p>
+<div class="filters" id="filters"></div><div class="grid" id="grid"></div></div></section>
+
+<section id="skills"><div class="w rv"><h2>Skills</h2><p class="sub">Tools I use day to day.</p>
+<div class="skills">
+<div class="sk"><h3>SQL and databases</h3><div class="chips"><span>Joins</span><span>Aggregations</span><span>Window functions</span><span>MySQL</span><span>Snowflake basics</span></div></div>
+<div class="sk"><h3>Dashboards and visuals</h3><div class="chips"><span>Power BI</span><span>QuickSight basics</span><span>Plotly</span><span>Seaborn</span><span>Matplotlib</span></div></div>
+<div class="sk"><h3>Python and automation</h3><div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Email automation</span></div></div>
+<div class="sk"><h3>Excel and reporting</h3><div class="chips"><span>Excel</span><span>KPI tracking</span><span>Weekly and monthly reports</span><span>Documentation</span></div></div>
+<div class="sk"><h3>Data quality and AI evaluation</h3><div class="chips"><span>Data cleaning</span><span>Validation</span><span>Dataset versioning</span><span>Rubric-based QC</span><span>LLM benchmarking</span></div></div>
+<div class="sk"><h3>Tools and ways of working</h3><div class="chips"><span>Git and GitHub</span><span>Odoo</span><span>Postman</span><span>REST APIs</span><span>Docker basics</span><span>Agile</span></div></div>
+</div></div></section>
+
+<section><div class="w two rv">
+<div><h2>Education</h2><h3>B.Tech in Computer Science</h3><p style="color:var(--mut);margin:0">Accurate Institute of Management and Technology, Greater Noida<br>October 2022 to June 2026</p></div>
+<div><h2>Certifications</h2><ul style="padding-left:18px;margin:0"><li>GenAI Powered Data Analytics Job Simulation, Tata (Forage), June 2025</li><li>Data Analytics Job Simulation, Deloitte (Forage), June 2025</li><li>30-Days SQL Micro Course, September 2025</li></ul></div>
+</div></section>
+
+<section id="contact"><div class="w rv"><h2>Let’s work together</h2><p class="sub">I’m open to Data Analyst and AI/ML roles in Delhi NCR.</p>
+<a class="big" href="mailto:tr916634@gmail.com">tr916634@gmail.com</a>
+<p style="margin:14px 0 0;font:500 clamp(18px,3vw,26px) var(--h)"><a href="tel:+919971597010" style="text-decoration:none;color:var(--ink)">+91 99715 97010</a></p>
+<div class="btns" style="margin-top:22px"><a class="btn" href="https://linkedin.com/in/tarunkumar0030" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Tarun0030" target="_blank" rel="noopener">GitHub</a></div></div></section>
+<footer><div class="w">© 2026 Tarun Kumar</div></footer>
+
+<script>
+const G="https://github.com/Tarun0030/",PR="https://github.com/Tarun0030";
+const P=[
+["Customer Churn Analysis","Customer and finance","Python, pandas, seaborn, matplotlib","Analysed telecom customer data to understand churn. Handled missing TotalCharges values and built countplots, a churn pie chart, a correlation heatmap and boxplots. Month-to-month contracts, fiber optic without tech support, and senior citizens showed higher churn.",G+"Customer-Churn-Analysis"],
+["Pizza Hut Sales Analysis","Sales and retail","SQL","Used joins, aggregations and window functions to study revenue, order trends and the 7 PM to 9 PM peak. Looked at top sellers and order combinations for cross-selling.",G+"Pizzas-Sales-Stores"],
+["E-Commerce Predictive Analysis","Sales and retail","Python, Pandas, Plotly","Cleaned and analysed 9,994 transactions for sales and profit trends. Built month, sub-category and profit margin features.",G+"E-Commerce-"],
+["Credit Card Financial Dashboard","Customer and finance","Dashboard","Financial dashboard built on credit card data to track key metrics and spending patterns.",G+"Credit-Card-Financial-Dashboard"],
+["Super Store Sales","Sales and retail","Sales analysis","Analysis of Super Store sales data to understand sales and profit performance.",G+"Super-Store-Sales"],
+["Retail Sales Analysis","Sales and retail","Retail analytics","Analysis of retail sales data to find trends and performance patterns.",G+"Retail_Sales_Analysis"],
+["Coffee Sales","Sales and retail","Sales analysis","Analysis of coffee sales data to understand product and sales trends.",G+"Coffee-Sales"],
+["Restaurant Data Analysis","Hospitality","Data analysis","Exploratory analysis of restaurant data to find patterns and insights.",G+"Restaurant-Data-Analysis"],
+["Airbnb Analysis","Hospitality","Data analysis","Analysis of Airbnb listing data to understand pricing and listing patterns.",G+"Air-BNB"],
+["HR Analytics Dashboard","HR and automation","Power BI","Interactive dashboard on employee attrition, hiring trends and workforce performance, with KPI visuals to support HR decisions.",PR],
+["Email Automation Tool","HR and automation","Python","Python script that sends emails through Gmail SMTP and removes repetitive manual work.",PR],
+["Team Task Manager","Web, AI and games","Full-stack web app","Full-stack team task manager for creating and tracking tasks, deployed on Railway.",G+"team-task-manager"],
+["SmartReply AI","Web, AI and games","AI project","AI-powered smart reply project.",G+"SmartreplyAI"],
+["Brick Breaker","Web, AI and games","Game","Classic brick breaker game.",G+"Brick_breaker"]];
+const cats=[...new Set(P.map(p=>p[1]))];
+const cnt=c=>P.filter(p=>p[1]==c).length,CC=["#ff7a45","#ff3d8b","#ffd166","#5eead4","#a78bfa"];
+let a=0;document.getElementById("donut").style.background="conic-gradient("+cats.map((c,i)=>{const s=a;a+=cnt(c)/P.length*100;return CC[i]+" "+s+"% "+a+"%"}).join(",")+")";
+document.getElementById("lg").innerHTML=cats.map((c,i)=>`<span><i style="background:${CC[i]}"></i>${c} (${cnt(c)})</span>`).join("");
+const ty=[["Analysis",8,CC[0]],["Dashboards",2,CC[1]],["Automation",1,CC[2]],["Apps and games",3,CC[3]]];
+document.getElementById("cols").innerHTML=ty.map(t=>`<div class="col"><b>${t[1]}</b><div style="--h:${t[1]/8*85}%;background:${t[2]}"></div></div>`).join("");
+document.getElementById("labs").innerHTML=ty.map(t=>`<span>${t[0]}</span>`).join("");
+const M=51,pc=m=>(m/M*100)+"%",tr=[["B.Tech Computer Science",0,44,CC[0]],["LLM Post-Training Intern",39,48,CC[1]],["LLM Post-Training Expert L1",48,50,CC[2]]];
+document.getElementById("tl").innerHTML=[["2023",3],["2024",15],["2025",27],["2026",39],["2027",51]].map(y=>`<div class="ax" style="left:${pc(y[1])}">${y[0]}</div>`).join("")+
+tr.map(t=>`<div class="tr"><div class="tb" style="left:${pc(t[1])};width:${pc(t[2]-t[1])};background:${t[3]}">${t[0]}</div></div>`).join("")+
+`<div class="tr">${[32,32.4,35].map((m,i)=>`<span class="dot" style="left:calc(${pc(m)} - 10px);${i==1?"display:none":""}" title="Certification"></span>`).join("")}<span style="position:absolute;left:calc(${pc(37)});top:10px;font-size:13px;color:var(--mut)">3 certifications (Jun and Sep 2025)</span></div>`;
+const sk=[["SQL and databases",5],["Dashboards",5],["Python",4],["Excel and reporting",4],["Data quality",5],["Tools and process",6]],mx=6;
+const pt=(i,v)=>{const g=-Math.PI/2+i*2*Math.PI/6;return[150+110*v/mx*Math.cos(g),150+110*v/mx*Math.sin(g)]};
+let rs2="";[2,4,6].forEach(r=>rs2+=`<polygon points="${sk.map((_,i)=>pt(i,r).join(",")).join(" ")}" fill="none" stroke="var(--line)"/>`);
+sk.forEach((s,i)=>{const o=pt(i,mx),l=pt(i,mx+1.3);rs2+=`<line x1="150" y1="150" x2="${o[0]}" y2="${o[1]}" stroke="var(--line)"/><text x="${l[0]}" y="${l[1]}" fill="var(--mut)" font-size="12" text-anchor="middle" dominant-baseline="middle">${s[0]}</text>`});
+rs2+=`<g class="rp"><polygon points="${sk.map((s,i)=>pt(i,s[1]).join(",")).join(" ")}" fill="#ff7a45" fill-opacity=".35" stroke="#ff7a45" stroke-width="2.5"/>${sk.map((s,i)=>{const q=pt(i,s[1]);return`<circle cx="${q[0]}" cy="${q[1]}" r="4.5" fill="#ff3d8b"/>`}).join("")}</g>`;
+document.getElementById("radar").innerHTML=rs2;
+const grid=document.getElementById("grid"),fl=document.getElementById("filters");
+function show(f){grid.innerHTML=P.filter(p=>f=="All"||p[1]==f).map(p=>`<div class="card"><div class="tag">${p[2]}</div><h3>${p[0]}</h3><p>${p[3]}</p><a href="${p[4]}" target="_blank" rel="noopener">View on GitHub</a></div>`).join("");
+fl.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.textContent==f))}
+fl.innerHTML=["All",...cats].map(c=>`<button>${c}</button>`).join("");
+fl.onclick=e=>{if(e.target.tagName=="BUTTON")show(e.target.textContent)};show("All");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");
+e.target.querySelectorAll(".fill").forEach(f=>f.style.width=f.dataset.w+"%");
+e.target.querySelectorAll("[data-to]").forEach(n=>{const t=+n.dataset.to,s=performance.now();(function f(x){const p=Math.min((x-s)/1400,1);n.textContent=Math.round(t*p).toLocaleString("en-US");if(p<1)requestAnimationFrame(f)})(s)});
+if(e.target.querySelector("#bars"))e.target.querySelectorAll(".fill").forEach(f=>f.style.width=f.dataset.w+"%");
+io.unobserve(e.target)}),{threshold:.2});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+const R=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const roles=["Data Analyst","AI Evaluation Specialist","SQL and Power BI builder"],te=document.getElementById("typed");
+if(R)te.textContent=roles[0];else{let i=0,j=0,d=0;(function t(){const w=roles[i];j+=d?-1:1;te.textContent=w.slice(0,j);let s=d?35:70;if(!d&&j==w.length){d=1;s=1400}else if(d&&j==0){d=0;i=(i+1)%roles.length;s=300}setTimeout(t,s)})()}
+const q='<span class="k">SELECT</span> order_hour,\n  <span class="k">COUNT</span>(*) <span class="k">AS</span> orders,\n  <span class="k">SUM</span>(price) <span class="k">AS</span> revenue\n<span class="k">FROM</span> pizza_orders\n<span class="k">GROUP BY</span> order_hour\n<span class="k">ORDER BY</span> revenue <span class="k">DESC</span>;\n\n<span class="n">-- sample query, finds peak hours</span>',cd=document.getElementById("code");
+if(R)cd.innerHTML=q;else{let k=0;(function t(){let i=q.slice(0,k);const o=i.lastIndexOf("<"),c=i.lastIndexOf(">");if(o>c){k=q.indexOf(">",o)+1;i=q.slice(0,k)}cd.innerHTML=i+"▌";if(k<q.length){k++;setTimeout(t,28)}else cd.innerHTML=q})()}
+const cv=document.getElementById("net"),cx=cv.getContext("2d");let W,H,N=[];
+function rs(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;N=Array.from({length:Math.min(55,W/16)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}
+function dr(){cx.clearRect(0,0,W,H);const c=getComputedStyle(document.documentElement).getPropertyValue("--a").trim()||"#22d3ee";cx.strokeStyle=c;cx.fillStyle=c;
+N.forEach((p,i)=>{if(!R){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}cx.beginPath();cx.arc(p.x,p.y,2,0,7);cx.fill();
+for(let j=i+1;j<N.length;j++){const d=Math.hypot(p.x-N[j].x,p.y-N[j].y);if(d<120){cx.globalAlpha=1-d/120;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(N[j].x,N[j].y);cx.stroke();cx.globalAlpha=1}}});
+if(!R)requestAnimationFrame(dr)}
+rs();dr();addEventListener("resize",()=>{rs();if(R)dr()});
+</script>
+</body>
+</html>
